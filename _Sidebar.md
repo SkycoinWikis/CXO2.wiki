@@ -7,7 +7,7 @@
 [![last-release-date][release-date-image]][releases-url]
 ***
 [CXO-Tracker](https://cxo.skycoin.com)\
-[CXO Pubkey Sharing Telegram Group](https://t.me/cxofileshare)
+[CXO Pubkey Sharing (Telegram)](https://t.me/cxofileshare)
 ***
 **Get Started**\
 [Installation](./installation)
