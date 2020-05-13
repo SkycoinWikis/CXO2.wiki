@@ -6,6 +6,7 @@
 [![GitHub release][github-release-image]][github-release-url]\
 [![last-release-date][release-date-image]][releases-url]
 ***
+**Tracking and Pubkeys**
 [CXO-Tracker](https://cxo.skycoin.com)\
 [CXO Pubkey Sharing (Telegram)](https://t.me/cxofileshare)
 ***
@@ -23,8 +24,6 @@
 [**Open Source Projects**](./#open-source-projects)
 ***
 [**Social Networks**](./#social-networks)
-***
-[**Special Pubkeys**](./cxo2-pubkeys)
 
 
 [build-status-branch-develop]: https://travis-ci.com/SkycoinProject/cxo-2.svg?branch=develop
