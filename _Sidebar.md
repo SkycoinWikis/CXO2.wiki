@@ -23,6 +23,8 @@
 [**Open Source Projects**](./#open-source-projects)
 ***
 [**Social Networks**](./#social-networks)
+***
+[**Special Pubkeys**](./cxo2-pubkeys)
 
 
 [build-status-branch-develop]: https://travis-ci.com/SkycoinProject/cxo-2.svg?branch=develop
