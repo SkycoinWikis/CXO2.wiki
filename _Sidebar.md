@@ -13,10 +13,10 @@
 [Installation](./installation)
 ***
 **Basics**\
-[Base](../cxo/base)\
-[Deep](../cxo/deep)\
-[Data Encoding](../cxo/data-encoding)\
-[References Encoding](../cxo/references-encoding)
+[Base] (./base)\
+[Deep] (./deep)\
+[Data Encoding] (./data-encoding)\
+[References Encoding] (./references-encoding)
 ***
 **Tutorials**
 ***
