@@ -1,4 +1,4 @@
-![CXO2](../../Images/blob/master/headers/cxo2.png?raw=true)
+![CXO2](../../Images/blob/master/headers/cxo.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**SOFTWARE**](../../SkycoinProject/wiki#software) » **CXO 2**
 
 #  Welcome to the CXO 2 wiki!
