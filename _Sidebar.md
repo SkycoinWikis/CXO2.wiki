@@ -24,7 +24,8 @@
 [**Open Source Projects**](./#open-source-projects)
 ***
 [**Social Networks**](./#social-networks)
-
+***
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/CXO2/wiki)
 
 [build-status-branch-develop]: https://travis-ci.com/SkycoinProject/cxo-2.svg?branch=develop
 [build-status-url-develop]: https://travis-ci.com/SkycoinProject/cxo-2
